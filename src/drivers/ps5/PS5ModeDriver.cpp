@@ -137,9 +137,12 @@ bool PS5ModeDriver::getDongleAuthRequired() {
 
 const char * PS5ModeDriver::statusLabel() {
     const char * text = "PS5";
-    if (path == Path::PS5 && ps5.getAuthSent() && ps5.readyAuth() != nullptr) {
-        snprintf(label, sizeof(label), "PS5%s", ps5.readyAuth()->shortName());
+    PS5Auth * auth = path == Path::PS5 ? ps5.readyAuth() : nullptr;
+    if (auth != nullptr && ps5.getAuthSent()) {
+        snprintf(label, sizeof(label), "PS5%s", auth->shortName());
         text = label;
+    } else if (auth != nullptr && strcmp(auth->shortName(), "P5G") == 0) {
+        text = "P5G?";
     } else if (path == Path::PS4 && ps4.getAuthSent()) {
         bool keys = Storage::getInstance().getGamepadOptions().ps5AuthType == InputModeAuthType::INPUT_MODE_AUTH_TYPE_KEYS;
         text = keys ? "PS4:AS" : "PS5:AS";

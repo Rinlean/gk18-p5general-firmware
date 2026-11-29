@@ -98,6 +98,7 @@ public:
 
     // Status bar text, padded to 6 characters:
     //   PS5P5G / PS5MS5  PS5 path, console auth done via P5General / MagicBoots S5
+    //   P5G?            P5General is ready and console authentication is pending
     //   PS5:AS           PS4 path, auth done via PS4 USB dongle
     //   PS4:AS           PS4 path, auth done via PS4 key files
     //   PS5              no completed auth
