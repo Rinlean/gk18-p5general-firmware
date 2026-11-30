@@ -1,4 +1,11 @@
-**Guilekeys GK18:** [Firmware download, setup, and OLED restore](GK18.md)
+# Guilekeys GK18 P5General Firmware
+
+Custom [GP2040-CE](https://github.com/OpenStickCommunity/GP2040-CE/tree/f0ac65e3ec71bcdb55f3561ab82c38e2ce3b5f2e) build for the RP2040-based **Guilekeys GK18** leverless controller, adding **Besavior P5General** PS5 dongle support via the `EXT` USB-A port, a `P5G?` / `PS5P5G` OLED status indicator, and a stock OLED layout restore file.
+
+- **Download:** [GK18-P5General-OLED-status.uf2](dist/GK18-P5General-OLED-status.uf2)
+- **Install, OLED restore & build guide:** [GK18.md](GK18.md)
+
+---
 
 <p align="center">
   <a href="https://gp2040-ce.info">
